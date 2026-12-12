@@ -16,8 +16,6 @@
 **Live Application:** [Explore FieldSync](https://field-sync-web-application.vercel.app)
 ## Application Preview
 
-![FieldSync Homepage](images/homepage.png)
-
 **Source Code:** **Source Code:** [GitHub Repository](https://github.com/tejaswinachiyar/FieldSync-WebApplication)
 
 ---
