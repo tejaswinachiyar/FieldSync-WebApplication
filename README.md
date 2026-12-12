@@ -1,10 +1,44 @@
-# FieldSync-WebApplication
-FieldSync — A full-stack platform connecting users with nearby daily-wage field workers (painters, plumbers, electricians &amp; more). Search by skill &amp; location, compare by wage, rating &amp; reviews, book helpers, and manage verifications via an admin panel. Built with Spring Boot &amp; React.
-## 📖 About
 
-**FieldSync** is a marketplace web application that bridges the gap between people who need skilled field work done and daily-wage workers in their area. Users can search for helpers by skill category and location, compare them by wage, star rating, and written reviews, then book them directly through the platform.
+# FieldSync
+
+### Bridging Local Talent with Real-World Opportunities
+
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
+![Java](https://img.shields.io/badge/Java-Backend-orange?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?logo=springboot)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)
+![Vercel](https://img.shields.io/badge/Vercel-Deployment-black?logo=vercel)
+
+**Live Application:** [Explore FieldSync](https://field-sync-web-application.vercel.app)
+
+**Source Code:** git clone https://github.com/tejaswinachiyar/FieldSync-WebApplication.git
+cd FieldSync-WebApplication
 
 ---
+
+## Project Overview
+
+FieldSync is a full-stack, location-based service marketplace designed to bridge the gap between customers and skilled daily-wage professionals.
+
+The platform enables users to discover nearby workers, compare wages, evaluate ratings and reviews, verify worker credibility, and book services through a unified digital ecosystem.
+
+## Problem Statement
+
+Skilled local workers often rely on informal networks and word-of-mouth referrals to find employment. Customers face challenges in identifying reliable professionals, comparing service costs, and verifying worker credibility.
+
+FieldSync addresses these challenges through a centralized, transparent, and accessible digital marketplace that connects local talent with real-world opportunities.
+
+## Project Objectives
+
+- Improve digital visibility for skilled local workers.
+- Enable location-based service discovery.
+- Promote transparent wage comparison.
+- Establish trust through verification and reviews.
+- Streamline service booking and management.
+- Support an inclusive digital employment ecosystem.
+
+---
+
 
 ## ✨ Features
 
@@ -50,6 +84,24 @@ FieldSync — A full-stack platform connecting users with nearby daily-wage fiel
 | React Leaflet | 5 | Interactive maps |
 | Lucide React | — | Icon library |
 | canvas-confetti | — | Celebration animations |
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Customers] --> D[React Frontend]
+    B[Service Professionals] --> D
+    C[Administrator] --> D
+    D <-->|REST API| E[Spring Boot Backend]
+    E <--> F[(PostgreSQL Database)]
+    E <--> G[Google OAuth2]
+    E --> H[JWT Authentication]
+    E --> I[Swagger API Documentation]
+```
+
+The application follows a client-server architecture, separating the presentation layer, business logic, authentication, and data persistence to support maintainability and future scalability.
 
 ---
 
@@ -201,3 +253,31 @@ Once the backend is running, visit:
 > **http://localhost:8080/swagger-ui.html**
 
 ---
+
+## Future Enhancements
+
+- AI-powered worker recommendation and intelligent service matching.
+- Multilingual accessibility for regional users.
+- Real-time communication between customers and service professionals.
+- Integrated digital payment system.
+- Intelligent fraud detection and trust scoring.
+- Demand forecasting and workforce analytics.
+- Mobile application for improved accessibility.
+
+---
+
+## Social Impact
+
+FieldSync aims to reduce the digital divide in the informal workforce by improving employment accessibility, service transparency, and trust between customers and skilled professionals.
+
+---
+
+## Developer
+
+**Tejaswi S**
+
+B.E. Computer Science and Engineering  
+Sathyabama Institute of Science and Technology
+
+- [GitHub Profile](https://github.com/tejaswinachiyar)
+- [Live Project](https://field-sync-web-application.vercel.app)
