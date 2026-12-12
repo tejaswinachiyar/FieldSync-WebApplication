@@ -8,11 +8,17 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?logo=springboot)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)
 ![Vercel](https://img.shields.io/badge/Vercel-Deployment-black?logo=vercel)
+![JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens)
+![OAuth2](https://img.shields.io/badge/Google-OAuth2-4285F4?logo=google)
+![Swagger](https://img.shields.io/badge/API-Swagger-85EA2D?logo=swagger)
+![Leaflet](https://img.shields.io/badge/Maps-Leaflet-199900?logo=leaflet)
 
 **Live Application:** [Explore FieldSync](https://field-sync-web-application.vercel.app)
+## Application Preview
 
-**Source Code:** git clone https://github.com/tejaswinachiyar/FieldSync-WebApplication.git
-cd FieldSync-WebApplication
+![FieldSync Homepage](images/homepage.png)
+
+**Source Code:** **Source Code:** [GitHub Repository](https://github.com/tejaswinachiyar/FieldSync-WebApplication)
 
 ---
 
